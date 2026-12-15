@@ -383,8 +383,8 @@ textarea.campo {
 .consentimento {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: var(--spc-2xs);
+    align-items: flex-start;
+    gap: 0.5rem;
 }
 
 .consentimento .form-erro {
@@ -396,8 +396,9 @@ textarea.campo {
     --check-border-color: var(--cor-texto-2);
     --check-checked-bg: var(--cor-marca);
     --check-checked-border-color: var(--cor-marca);
-    margin-block: 0;
     cursor: pointer;
+    flex-shrink: 0; 
+    margin-block: 0;
 }
 
 .consentimento .check::before {
@@ -409,7 +410,9 @@ textarea.campo {
 }
 
 .consentimento label {
-    cursor: pointer;
+    cursor: pointer;    
+    flex: 1;
+    min-width: 0;
 }
 
 .form-erro {
