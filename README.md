@@ -28,5 +28,5 @@ Descompacte o .zip e abra o arquivo index.html no navegador.
 - Apoio usado: Design inspirado no trabalho de https://olaolu.dev/work; utilizado estruturas do Bootstrap 6 para prática e elaboração do projeto (https://getbootstrap.com/docs/6.0/); utilizado ChatGPT e Claude para retirar dúvidas quanto ao código, auxiliar na criação dos @media-query em style.css, validação em main.js e revisão do código em busca de falhas; utilizado Claude (Claude Code) para reestruturar o HTML das páginas, o style.css e o main.js (correções de acessibilidade, responsividade e validação), reduzir as capturas dos carrosséis para 1200px de largura e configurar o Bootstrap e as fontes em arquivos locais, para o site funcionar sem internet; utilizado o aplicativo Figma para a criação dos esboços em esboco.jpeg.
 
 ## Links (opcional)
-- Repositório no GitHub: (https://github.com/lukasdelpiero)
-- Site publicado: ______
+- Repositório no GitHub: (https://github.com/lukasdelpiero/portfolio-website)
+- Site publicado: (https://lukasdelpiero.github.io/portfolio-website)
